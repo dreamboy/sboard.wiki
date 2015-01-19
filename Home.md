@@ -1,3 +1,5 @@
-Welcome to the sboard wiki!
+#Sboard
 
-Post로 모든것이 되는 세상... 이란... 없을꺼야 ㅋㅋㅋ
+## Post
+
+Post에 대한 CRUD는 기본적으로 JPARepository 를 이용.
